@@ -1,0 +1,5 @@
+As of my last knowledge update in January 2022, OpenWeatherMap (OpenWeather) provides various APIs (Application Programming Interfaces) that developers can use to access weather data for their own apps. However, the specific terms of use and licensing agreements may vary depending on the type of API and the level of access required.
+
+It's crucial to review OpenWeather's current terms of service, licensing agreements, and documentation to understand the permissions and restrictions associated with using their data in your application. The terms may cover aspects such as data usage limits, attribution requirements, and any fees associated with certain levels of access or premium features.
+
+Developers should always ensure compliance with the terms set by data providers to avoid any legal or ethical issues related to the use of third-party data. Since details may change over time, I recommend checking OpenWeather's official website or contacting their support for the most up-to-date information regarding their APIs and data usage policies.
